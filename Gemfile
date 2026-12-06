@@ -10,7 +10,7 @@ gem "trilogy", "~> 2.7"
 gem "puma", ">= 5.0"
 
 # 日本語のエラーメッセージ・日付の表記
-gem "rails-i18n", "~> 8.0"
+gem "rails-i18n", "~> 8.1"
 # Use JavaScript with ESM import maps [https://github.com/rails/importmap-rails]
 gem "importmap-rails"
 # Hotwire's SPA-like page accelerator [https://turbo.hotwired.dev]
